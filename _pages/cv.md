@@ -11,54 +11,36 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* M.Kom. in Computer Science, Brawijaya University, 2020
+* S.Kom. in Informatic Engineering, Brawijaya University, 2017
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Samsung Research Indonesia
+  * Data Engineer (Jan 2026 - Present)
+    * Monitor jobs and pipelines for data sources across AWS, Databricks, Airflow, and other platforms.
+    * Manage and resolve job and pipeline alerts to ensure reliable data operations.
+    * Develop monitoring tools using AI agents to improve operational efficiency.
+    * Build dashboards to monitor model performance and data quality.
+    * Design, develop, and maintain scheduled data pipelines to support AI agents.
+  * Data Analyst (Jan 2024 - Dec 2025)
+    * Project: Analysis of Data Appliances
+      * Analyzed Samsung’s Data Appliance usage data using Python and SQL to generate insights for product performance and user behavior.
+      * Built XGBoost models to identify key drivers affecting appliance performance, improving feature understanding for product analytics. Applied Word2Vec embeddings to identify semantic similarity between product features.
+  * Data Scientist (Aug 2022 - Dec 2023)
+    * Project: Research of Recommender System
+      * Built end-to-end data pipelines for recommender system training, including automated data ingestion, scheduling, and feature engineering using PyTorch and Tensorflow, and exposed the trained recommender model through a Flask REST API.
+      * Developed and fine-tuned machine learning recommender models to improve recommendation accuracy.
+      * Evaluated model performance using offline metrics (e.g., precision/recall, ranking metrics) and improved recommendation quality compared to baseline models.
+      * Evaluated recommender system performance using metrics such as CTR (Click-Through Rate), conversion rate, and impression analysis.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Python
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
